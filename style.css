@@ -5,9 +5,9 @@
   --cartao:rgba(255,255,255,.045);
   --texto:#f4f6ff;
   --texto-suave:#aab3d6;
-  --ciano:#22d3ee;
-  --violeta:#8b5cf6;
-  --rosa:#f472b6;
+  --ciano:#67e8f9;
+  --violeta:#c4b5fd;
+  --rosa:#f9a8d4;
   --borda:rgba(255,255,255,.11);
   --raio:20px;
   --gradiente:linear-gradient(92deg,var(--ciano),var(--violeta) 55%,var(--rosa));
