@@ -1,5 +1,5 @@
 :root{
-  color-scheme:dark;
+  color-scheme:only dark;
   --fundo:#070b1a;
   --fundo-2:#0d1330;
   --cartao:rgba(255,255,255,.045);
@@ -13,8 +13,9 @@
   --gradiente:linear-gradient(92deg,var(--ciano),var(--violeta) 55%,var(--rosa));
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;background:#070b1a;color-scheme:only dark;forced-color-adjust:none}
 body{
+  forced-color-adjust:none;
   font-family:'Inter',system-ui,sans-serif;
   background:
     radial-gradient(900px 500px at 85% -5%,rgba(139,92,246,.28),transparent 60%),
